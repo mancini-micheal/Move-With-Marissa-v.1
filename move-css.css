@@ -1015,6 +1015,48 @@ button {
   }
 }
 
+@media (max-width: 600px) and (orientation: portrait) {
+  .compact-contact .footer-inner {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .compact-contact .footer-left,
+  .compact-contact .footer-right {
+    width: 100%;
+    flex: 0 0 auto;
+    height: auto;
+  }
+
+  .compact-contact .footer-left {
+    min-height: 260px;
+  }
+
+  .compact-contact .footer-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .compact-contact .footer-right {
+    padding: 24px 20px 28px;
+    position: static;
+  }
+
+  .compact-contact .footer-right h2 {
+    position: static;
+    transform: none;
+    width: auto;
+    margin: 0 0 16px;
+  }
+
+  .compact-contact .contact-columns {
+    margin-top: 0;
+    gap: 18px;
+  }
+}
+
 .contact-page .Div1 {
   height: 340px;
 }
